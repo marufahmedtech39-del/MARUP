@@ -1,0 +1,2 @@
+-keep class com.google.firebase.ai.** { *; }
+-keepattributes *Annotation*, Signature
